@@ -1,0 +1,19 @@
+{
+  "name": "white-label-widget-obfuscation",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node ./scripts/build.mjs",
+    "build:example": "cross-env CUSTOMER_KEY=demo AGENT_ID=agent_5701knnza9ghffkvvrz7061p11qz WIDGET_SRC=https://cdn.example.com/widget/convai-widget-embed.js node ./scripts/build.mjs"
+  },
+  "dependencies": {
+    "javascript-obfuscator": "^4.1.1"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "esbuild": "^0.25.6",
+    "terser": "^5.39.0"
+  }
+}
+
